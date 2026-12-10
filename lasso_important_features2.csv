@@ -1,0 +1,433 @@
+,feat_names,feat_weights
+0,ohe__in.aiannh_area_No,218.87172671496742
+11,ohe__in.ashrae_iecc_climate_zone_2004_5A,2873.260375224819
+12,ohe__in.ashrae_iecc_climate_zone_2004_5B,2169.3896377610813
+13,ohe__in.ashrae_iecc_climate_zone_2004_6A,4787.477259660667
+14,ohe__in.ashrae_iecc_climate_zone_2004_6B,4032.500751257095
+15,ohe__in.ashrae_iecc_climate_zone_2004_7A,7830.602133182688
+16,ohe__in.ashrae_iecc_climate_zone_2004_7AK,2568.1261209404965
+17,ohe__in.ashrae_iecc_climate_zone_2004_7B,6292.363719185717
+61,"ohe__in.city_AZ, Mesa",315.99395951279644
+169,"ohe__in.city_CA, Los Angeles",80.28147970181843
+289,"ohe__in.city_CO, Denver",33.653662066423955
+376,"ohe__in.city_FL, Miami",356.7769867676701
+530,"ohe__in.city_IN, Fort Wayne",52.993814233121384
+547,ohe__in.city_In another census Place,67.00867855712916
+557,"ohe__in.city_KS, Topeka",435.89951653335214
+561,"ohe__in.city_KY, Lexington-Fayette",269.5425698978994
+714,"ohe__in.city_MO, St Louis",1490.8870181239602
+758,"ohe__in.city_NE, Omaha",456.49663101237917
+830,ohe__in.city_Not in a census Place,12.521834329996715
+877,"ohe__in.city_OK, Oklahoma City",62.62216368619083
+943,"ohe__in.city_TN, Memphis",95.11620716320348
+949,"ohe__in.city_TX, Amarillo",910.528437559532
+1141,ohe__in.county_G0100030,1171.8127248473663
+1184,ohe__in.county_G0100890,268.8424401509523
+1215,ohe__in.county_G0400150,907.5989783670902
+1225,ohe__in.county_G0500070,66.33460786131394
+1305,ohe__in.county_G0600170,8129.571653486732
+1317,ohe__in.county_G0600410,590.5077598670758
+1325,ohe__in.county_G0600570,927.1549167942853
+1327,ohe__in.county_G0600610,4817.419347654708
+1330,ohe__in.county_G0600670,221.1033658488574
+1345,ohe__in.county_G0600970,1928.4968277933397
+1351,ohe__in.county_G0601090,3177.8015069591206
+1368,ohe__in.county_G0800310,30.119663715981556
+1387,ohe__in.county_G0800690,27.651655174764397
+1413,ohe__in.county_G0801230,1196.4443678914558
+1420,ohe__in.county_G0900110,698.4981548457303
+1424,ohe__in.county_G1000030,2096.051867904487
+1437,ohe__in.county_G1200210,1741.3806248485341
+1461,ohe__in.county_G1200710,639.5460805230763
+1484,ohe__in.county_G1201150,149.17742581978527
+1526,ohe__in.county_G1300670,165.2186457124821
+1537,ohe__in.county_G1300890,149.20386772542227
+1560,ohe__in.county_G1301350,719.3982566308684
+1708,ohe__in.county_G1700310,596.155774415593
+1714,ohe__in.county_G1700430,2622.6874162112395
+1737,ohe__in.county_G1700890,1691.0175330910495
+1739,ohe__in.county_G1700930,696.1540354606251
+1741,ohe__in.county_G1700970,2120.9747223837453
+1748,ohe__in.county_G1701110,925.6282650746854
+1749,ohe__in.county_G1701130,303.78540572697324
+1791,ohe__in.county_G1701970,292.8836682707414
+1793,ohe__in.county_G1702010,1251.6663636664503
+1796,ohe__in.county_G1800030,760.5243641392417
+1814,ohe__in.county_G1800390,2320.685088965982
+1837,ohe__in.county_G1800850,1215.0698981179737
+1839,ohe__in.county_G1800890,381.89729083388556
+1844,ohe__in.county_G1800990,118.70340823869982
+1865,ohe__in.county_G1801410,3108.82240750273
+1917,ohe__in.county_G1900610,537.7079057128554
+1983,ohe__in.county_G1901930,2434.5673477768096
+2008,ohe__in.county_G2000450,557.5125100474216
+2031,ohe__in.county_G2000910,1342.7886877447927
+2074,ohe__in.county_G2001770,228.88754307895627
+2120,ohe__in.county_G2100590,32.375075951141575
+2124,ohe__in.county_G2100670,39.78893058763872
+2149,ohe__in.county_G2101170,1330.064484638609
+2276,ohe__in.county_G2300030,603.0125939874491
+2292,ohe__in.county_G2400030,184.81998312081197
+2296,ohe__in.county_G2400130,1308.9959675614805
+2321,ohe__in.county_G2500130,1064.658636668823
+2323,ohe__in.county_G2500170,514.1966072613509
+2328,ohe__in.county_G2500270,3117.277588183129
+2337,ohe__in.county_G2600170,252.5781623869301
+2353,ohe__in.county_G2600490,124.16452707392374
+2369,ohe__in.county_G2600810,383.1903306566201
+2378,ohe__in.county_G2600990,1142.0852247733792
+2380,ohe__in.county_G2601030,3329.8709265902176
+2391,ohe__in.county_G2601250,1360.6368638977399
+2401,ohe__in.county_G2601450,2109.062703030002
+2409,ohe__in.county_G2601610,116.46827199469674
+2466,ohe__in.county_G2701090,147.60356582141156
+2484,ohe__in.county_G2701450,45.59440705598993
+2497,ohe__in.county_G2701710,444.41587697402616
+2515,ohe__in.county_G2800330,466.0830496827435
+2590,ohe__in.county_G2900190,595.1623695629505
+2599,ohe__in.county_G2900370,253.5421251096843
+2628,ohe__in.county_G2900950,599.1439111117185
+2663,ohe__in.county_G2901650,1406.7932725911246
+2672,ohe__in.county_G2901830,264.61660613474834
+2676,ohe__in.county_G2901890,1762.056600870618
+2695,ohe__in.county_G2905100,35.153262162939235
+2869,ohe__in.county_G3400070,363.4612571521927
+2872,ohe__in.county_G3400130,3209.792222360875
+2874,ohe__in.county_G3400170,1232.7100372386046
+2877,ohe__in.county_G3400230,2137.2805857769017
+2878,ohe__in.county_G3400250,1697.4394080249708
+2880,ohe__in.county_G3400290,248.5003205028768
+2885,ohe__in.county_G3400390,1873.187764703004
+2934,ohe__in.county_G3600290,3017.23436118502
+2947,ohe__in.county_G3600550,1035.588382647856
+2951,ohe__in.county_G3600630,3003.0005937170476
+2953,ohe__in.county_G3600670,2451.4745632368713
+2960,ohe__in.county_G3600810,1252.849963869058
+2964,ohe__in.county_G3600890,2292.890694400439
+2979,ohe__in.county_G3601190,17.592962019329466
+3149,ohe__in.county_G3900350,2585.1571623417003
+3162,ohe__in.county_G3900610,68.13898739002784
+3174,ohe__in.county_G3900850,1962.8520350928447
+3178,ohe__in.county_G3900930,1677.178597347181
+3179,ohe__in.county_G3900950,1188.1398798273633
+3208,ohe__in.county_G3901530,203.7300822694046
+3216,ohe__in.county_G3901690,170.37064309664535
+3274,ohe__in.county_G4001090,155.61643080598637
+3341,ohe__in.county_G4200170,655.6980049656682
+3347,ohe__in.county_G4200290,1282.8020349509106
+3357,ohe__in.county_G4200490,1287.0770301788266
+3377,ohe__in.county_G4200890,38.83747923927881
+3378,ohe__in.county_G4200910,523.0613020583453
+3403,ohe__in.county_G4400070,170.3614235874066
+3427,ohe__in.county_G4500450,94.85815365669954
+3577,ohe__in.county_G4701250,334.4992401996121
+3623,ohe__in.county_G4800270,1143.3273076598066
+3640,ohe__in.county_G4800610,779.3172166535018
+3652,ohe__in.county_G4800850,73.00655098877957
+3716,ohe__in.county_G4802150,1146.589519269329
+3757,ohe__in.county_G4803030,1752.902117154401
+3760,ohe__in.county_G4803090,1091.720233516388
+3847,ohe__in.county_G4804850,1555.471291152985
+3928,ohe__in.county_G5100590,823.0692680814934
+3952,ohe__in.county_G5101070,559.0538209566765
+3972,ohe__in.county_G5101530,1471.0005000304875
+4063,ohe__in.county_G5300630,810.0758425135309
+4124,ohe__in.county_G5401070,478.0258691601111
+4175,ohe__in.county_G5500970,304.5984128867039
+4226,"ohe__in.county_and_puma_G0100030, G01002600",42.58835819902246
+4362,"ohe__in.county_and_puma_G0400150, G04000600",43.61370380499682
+4384,"ohe__in.county_and_puma_G0500070, G05000100",5.660618822343843
+4484,"ohe__in.county_and_puma_G0600170, G06001700",40.744507859730334
+4586,"ohe__in.county_and_puma_G0600570, G06005700",12.50522718205513
+4731,"ohe__in.county_and_puma_G0601090, G06000300",15.523647360166892
+4868,"ohe__in.county_and_puma_G1000030, G10000102",850.3271253419618
+4947,"ohe__in.county_and_puma_G1200710, G12007101",248.1137355671715
+4967,"ohe__in.county_and_puma_G1200860, G12008604",1319.2981252470215
+5003,"ohe__in.county_and_puma_G1200970, G12009701",520.9498247495666
+5387,"ohe__in.county_and_puma_G1700930, G17003700",4.245155285612396
+5402,"ohe__in.county_and_puma_G1701130, G17002000",0.4183145947756338
+5476,"ohe__in.county_and_puma_G1800390, G18000500",0.4280482175015592
+5501,"ohe__in.county_and_puma_G1800850, G18000800",0.4285606296014966
+5517,"ohe__in.county_and_puma_G1800990, G18000800",0.4389595691891408
+5592,"ohe__in.county_and_puma_G1900610, G19000700",0.44427668588403835
+5660,"ohe__in.county_and_puma_G1901930, G19002000",0.44552853915207014
+5687,"ohe__in.county_and_puma_G2000450, G20000700",0.44948499917404405
+5711,"ohe__in.county_and_puma_G2000910, G20000602",348.1812358544706
+5806,"ohe__in.county_and_puma_G2100590, G21001500",0.46206144609785793
+5842,"ohe__in.county_and_puma_G2101170, G21002400",0.47169146043959886
+5981,"ohe__in.county_and_puma_G2300030, G23000100",0.4725940909345548
+6014,"ohe__in.county_and_puma_G2400130, G24000400",0.47927151793011485
+6130,"ohe__in.county_and_puma_G2600170, G26001400",0.46532960875918766
+6186,"ohe__in.county_and_puma_G2601030, G26000100",0.4710420849968125
+6202,"ohe__in.county_and_puma_G2601250, G26002906",592.8390809610872
+6215,"ohe__in.county_and_puma_G2601450, G26001500",0.47795658865693197
+6308,"ohe__in.county_and_puma_G2701090, G27002500",0.5085819169355571
+6326,"ohe__in.county_and_puma_G2701370, G27000500",1038.5961862462495
+6331,"ohe__in.county_and_puma_G2701450, G27000900",0.5128220727750907
+6345,"ohe__in.county_and_puma_G2701710, G27001800",0.5144619749359177
+6363,"ohe__in.county_and_puma_G2800330, G28000100",0.5146113131559895
+6441,"ohe__in.county_and_puma_G2900190, G29000600",0.5223671003392061
+6450,"ohe__in.county_and_puma_G2900370, G29001100",0.5229305961139163
+6523,"ohe__in.county_and_puma_G2901650, G29000903",0.5340319132836673
+6780,"ohe__in.county_and_puma_G3400070, G34002104",588.2144448695158
+7011,"ohe__in.county_and_puma_G3600890, G36000100",0.5954678002019648
+7364,"ohe__in.county_and_puma_G3901690, G39002000",0.1408811650536113
+7592,"ohe__in.county_and_puma_G4200890, G42000600",0.14570727362951752
+7680,"ohe__in.county_and_puma_G4500510, G45001102",303.96506330448375
+7843,"ohe__in.county_and_puma_G4701250, G47000300",0.3258448273089331
+8260,"ohe__in.county_and_puma_G4804850, G48000700",0.23793579663444767
+8613,"ohe__in.county_and_puma_G5401070, G54000700",0.9359353387125182
+8675,"ohe__in.county_and_puma_G5500970, G55001601",0.39316604681698764
+8725,ohe__in.puma_metro_status_Not/partially in metro area,209.6814030689557
+8726,ohe__in.state_AK,11752.551928603429
+8728,ohe__in.state_AR,2021.604845801729
+8734,ohe__in.state_DE,101.17970975262092
+8738,ohe__in.state_IA,4740.742613522277
+8740,ohe__in.state_IL,1432.1077915828696
+8742,ohe__in.state_KS,2379.021027883253
+8746,ohe__in.state_MD,479.0877228945886
+8748,ohe__in.state_MI,2588.326509882115
+8749,ohe__in.state_MN,6680.842027335108
+8750,ohe__in.state_MO,779.138111781484
+8752,ohe__in.state_MT,5478.2060211318985
+8754,ohe__in.state_ND,7592.633847202995
+8755,ohe__in.state_NE,4763.033612114991
+8757,ohe__in.state_NJ,489.3450312006354
+8760,ohe__in.state_NY,4102.318303136427
+8762,ohe__in.state_OK,4161.113426009637
+8764,ohe__in.state_PA,1270.299891552991
+8767,ohe__in.state_SD,5131.475384326721
+8769,ohe__in.state_TX,689.1796135587476
+8772,ohe__in.state_VT,543.3220798560734
+8773,ohe__in.state_WA,1188.5691513288034
+8774,ohe__in.state_WI,2214.718270782682
+8775,ohe__in.state_WV,341.05174308671275
+8776,ohe__in.state_WY,1037.9791868336497
+8780,ohe__in.geometry_attic_type_None,71.08448810271811
+8782,ohe__in.geometry_attic_type_Vented Attic,159.47724292680584
+8783,ohe__in.geometry_building_horizontal_location_mf_Left,123.61360201863366
+8784,ohe__in.geometry_building_horizontal_location_mf_Middle,178.60796557822763
+8791,ohe__in.geometry_building_horizontal_location_sfa_Right,125.49550989791413
+8793,ohe__in.geometry_building_level_mf_Middle,1101.0869490958282
+8803,ohe__in.geometry_building_number_units_mf_16,25.690666862731184
+8810,ohe__in.geometry_building_number_units_mf_24,161.13631906879255
+8816,ohe__in.geometry_building_number_units_mf_43,8.897399214867393
+8821,ohe__in.geometry_building_number_units_mf_8,321.5971909539673
+8828,ohe__in.geometry_building_number_units_sfa_16,15.684371469274621
+8846,ohe__in.geometry_building_type_acs_50 or more Unit,284.12090382853
+8847,ohe__in.geometry_building_type_acs_Mobile Home,32.1782602280935
+8850,ohe__in.geometry_building_type_height_Mobile Home,171.58200352376826
+8852,"ohe__in.geometry_building_type_height_Multi-Family with 5+ Units, 1-3 Stories",16.36121259342577
+8859,ohe__in.geometry_building_type_recs_Multi-Family with 5+ Units,2092.59678649282
+8862,ohe__in.geometry_floor_area_0-499,900.0651433117108
+8866,ohe__in.geometry_floor_area_2500-2999,169.46030822205194
+8867,ohe__in.geometry_floor_area_3000-3999,1003.7881194502439
+8868,ohe__in.geometry_floor_area_4000+,7690.85255222855
+8869,ohe__in.geometry_floor_area_500-749,140.62356667124988
+8871,ohe__in.geometry_foundation_type_Ambient,2494.803325001191
+8873,ohe__in.geometry_foundation_type_Slab,684.3399102306117
+8876,ohe__in.geometry_foundation_type_Vented Crawlspace,267.32264872015276
+8877,ohe__in.geometry_garage_1 Car,646.2940728957328
+8878,ohe__in.geometry_garage_2 Car,404.61059044569276
+8883,ohe__in.geometry_stories_low_rise_3,467.64428844624325
+8885,"ohe__in.geometry_wall_exterior_finish_Aluminum, Light",145.3725918311715
+8888,"ohe__in.geometry_wall_exterior_finish_Fiber-Cement, Light",430.73062960888046
+8889,ohe__in.geometry_wall_exterior_finish_None,52.85558139943823
+8892,"ohe__in.geometry_wall_exterior_finish_Stucco, Light",291.15103731017473
+8898,ohe__in.geometry_wall_type_Steel Frame,23.388671624440775
+8899,ohe__in.geometry_wall_type_Wood Frame,312.03948128869274
+8904,ohe__in.neighbors_7,12.208959338451837
+8909,ohe__in.orientation_Northeast,47.40891135207266
+8912,ohe__in.orientation_Southeast,62.01135219714595
+8913,ohe__in.orientation_Southwest,45.62878195157006
+8914,ohe__in.orientation_West,1.5525779999578038
+8915,ohe__in.vintage_1940s,1085.3644877414818
+8916,ohe__in.vintage_1950s,890.4869070978217
+8917,ohe__in.vintage_1960s,552.1563467451706
+8923,ohe__in.vintage_<1940,1872.2152211041941
+8925,ohe__in.infiltration_10 ACH50,210.52706293822519
+8932,ohe__in.infiltration_4 ACH50,109.7704888933862
+8936,ohe__in.infiltration_6 ACH50,184.39358994065577
+8937,ohe__in.infiltration_7 ACH50,163.19026118913783
+8938,ohe__in.infiltration_8 ACH50,232.84488435977258
+8940,ohe__in.insulation_ceiling_R-13,221.16768008488023
+8941,ohe__in.insulation_ceiling_R-19,0.11835179368339328
+8945,ohe__in.insulation_ceiling_R-7,1690.7764688271095
+8946,ohe__in.insulation_ceiling_Uninsulated,7459.382273570411
+8950,ohe__in.insulation_floor_None,396.0852825364362
+8951,ohe__in.insulation_floor_Uninsulated,1821.7831086786475
+8952,ohe__in.insulation_foundation_wall_None,5147.227071576691
+8953,ohe__in.insulation_foundation_wall_Uninsulated,4249.16508076213
+8957,"ohe__in.insulation_roof_Finished, R-13",334.94115699135716
+8962,"ohe__in.insulation_roof_Finished, R-7",991.7765063392615
+8963,"ohe__in.insulation_roof_Finished, Uninsulated",4403.428757342225
+8964,"ohe__in.insulation_roof_Unfinished, Uninsulated",20.969283561783524
+8966,"ohe__in.insulation_slab_2ft R10 Under, Horizontal",102.39132715499024
+8970,ohe__in.insulation_slab_Uninsulated,608.7849939030608
+8971,"ohe__in.insulation_wall_Brick, 12-in, 3-wythe, R-11",362.6334681517687
+8975,"ohe__in.insulation_wall_Brick, 12-in, 3-wythe, Uninsulated",985.4764514095867
+8980,"ohe__in.insulation_wall_CMU, 6-in Hollow, Uninsulated",349.7642378887028
+8981,"ohe__in.insulation_wall_Wood Stud, R-11",469.12162381790915
+8984,"ohe__in.insulation_wall_Wood Stud, R-7",278.2003684050723
+8985,"ohe__in.insulation_wall_Wood Stud, Uninsulated",1869.8318747602805
+8990,"ohe__in.roof_material_Tile, Clay or Ceramic",326.3558457571906
+8991,"ohe__in.roof_material_Tile, Concrete",448.2967263898421
+8994,ohe__in.window_areas_F15 B15 L15 R15,112.89034832814053
+8995,ohe__in.window_areas_F18 B18 L18 R18,190.04816302143553
+8996,ohe__in.window_areas_F30 B30 L30 R30,703.777462930418
+8999,"ohe__in.windows_Double, Clear, Metal, Air",347.7052138223124
+9004,"ohe__in.windows_Single, Clear, Metal",705.8769281906456
+9005,"ohe__in.windows_Single, Clear, Metal, Exterior Clear Storm",104.02321388342122
+9006,"ohe__in.windows_Single, Clear, Non-metal",594.1612549363048
+9013,"ohe__in.duct_leakage_and_insulation_10% Leakage to Outside, Uninsulated",887.1939565770155
+9017,"ohe__in.duct_leakage_and_insulation_20% Leakage to Outside, Uninsulated",2476.850952163403
+9018,"ohe__in.duct_leakage_and_insulation_30% Leakage to Outside, R-4",1796.8295889529993
+9019,"ohe__in.duct_leakage_and_insulation_30% Leakage to Outside, R-6",934.4653592797716
+9020,"ohe__in.duct_leakage_and_insulation_30% Leakage to Outside, R-8",955.9499013106879
+9021,"ohe__in.duct_leakage_and_insulation_30% Leakage to Outside, Uninsulated",4305.017620707971
+9023,ohe__in.duct_location_Crawlspace,674.2348188831771
+9027,ohe__in.duct_location_Unheated Basement,183.65962106769337
+9028,ohe__in.cooling_unavailable_days_1 day,7.30856190943204
+9030,ohe__in.cooling_unavailable_days_1 week,152.91218566631676
+9039,ohe__in.cooling_setpoint_67F,41.4933750850716
+9040,ohe__in.cooling_setpoint_68F,275.5783516638924
+9041,ohe__in.cooling_setpoint_70F,463.55966485385727
+9042,ohe__in.cooling_setpoint_72F,382.81518684370616
+9043,ohe__in.cooling_setpoint_75F,247.50944696486792
+9047,ohe__in.cooling_setpoint_offset_magnitude_0F,39.74374485858608
+9048,ohe__in.cooling_setpoint_offset_magnitude_2F,47.409903074651204
+9051,ohe__in.cooling_setpoint_offset_period_Day Setup,41.12815932364356
+9061,ohe__in.cooling_setpoint_offset_period_Day Setup -5h,274.6303521057159
+9092,ohe__in.cooling_setpoint_offset_period_Night Setback -3h,22.21315211659045
+9094,ohe__in.cooling_setpoint_offset_period_Night Setback -5h,175.41370082131763
+9099,ohe__in.cooling_setpoint_offset_period_Night Setup +4h,182.87385255126358
+9106,ohe__in.cooling_setpoint_offset_period_None,8.231763399959288
+9108,ohe__in.heating_fuel_Fuel Oil,1490.5719185478856
+9110,ohe__in.heating_fuel_Propane,251.95659558059123
+9111,ohe__in.heating_unavailable_days_1 day,63.19620925143759
+9115,ohe__in.heating_unavailable_days_3 days,137.88539679810498
+9117,ohe__in.heating_unavailable_days_Never,194.48834671944678
+9125,ohe__in.heating_setpoint_70F,0.49115972933935503
+9126,ohe__in.heating_setpoint_72F,1016.8321817673689
+9127,ohe__in.heating_setpoint_75F,1891.1565227475787
+9128,ohe__in.heating_setpoint_76F,1977.9363682741957
+9129,ohe__in.heating_setpoint_78F,2478.593797361684
+9130,ohe__in.heating_setpoint_80F,3345.050577369976
+9131,ohe__in.heating_setpoint_offset_magnitude_0F,828.5429515836103
+9133,ohe__in.heating_setpoint_offset_magnitude_3F,261.3835537633546
+9135,ohe__in.heating_setpoint_offset_period_Day,31.8080007204431
+9136,ohe__in.heating_setpoint_offset_period_Day +1h,588.4903132219483
+9137,ohe__in.heating_setpoint_offset_period_Day +2h,374.0685420729092
+9138,ohe__in.heating_setpoint_offset_period_Day +3h,449.7727166985461
+9139,ohe__in.heating_setpoint_offset_period_Day +4h,5.416044186581481
+9140,ohe__in.heating_setpoint_offset_period_Day +5h,222.73805197769803
+9145,ohe__in.heating_setpoint_offset_period_Day -5h,79.26657169770925
+9163,ohe__in.heating_setpoint_offset_period_Night -1h,79.7783016998045
+9165,ohe__in.heating_setpoint_offset_period_Night -3h,73.8967297160352
+9166,ohe__in.heating_setpoint_offset_period_Night -4h,300.05784885437083
+9167,ohe__in.heating_setpoint_offset_period_Night -5h,246.74409402165915
+9168,ohe__in.heating_setpoint_offset_period_None,16.927775640164747
+9169,"ohe__in.hvac_cooling_efficiency_AC, SEER 10",1607.8209260620124
+9170,"ohe__in.hvac_cooling_efficiency_AC, SEER 13",343.3630001444111
+9172,"ohe__in.hvac_cooling_efficiency_AC, SEER 8",2823.1796006137183
+9178,"ohe__in.hvac_cooling_efficiency_Room AC, EER 9.8",202.60888804893403
+9180,ohe__in.hvac_cooling_partial_space_conditioning_100% Conditioned,96.312393158083
+9184,ohe__in.hvac_cooling_partial_space_conditioning_80% Conditioned,273.3410585282506
+9185,ohe__in.hvac_cooling_partial_space_conditioning_<10% Conditioned,2068.5166524862366
+9187,ohe__in.hvac_cooling_type_Central AC,1313.038708626611
+9193,ohe__in.hvac_has_shared_system_None,2418.4321856640026
+9194,"ohe__in.hvac_heating_efficiency_ASHP, SEER 10, 6.2 HSPF",2239.0153822211787
+9204,"ohe__in.hvac_heating_efficiency_Fuel Furnace, 60% AFUE",6597.418303710733
+9205,"ohe__in.hvac_heating_efficiency_Fuel Furnace, 76% AFUE",1630.3177426466843
+9206,"ohe__in.hvac_heating_efficiency_Fuel Furnace, 80% AFUE",532.405288981826
+9208,"ohe__in.hvac_heating_efficiency_Fuel Wall/Floor Furnace, 60% AFUE",3886.628792079628
+9209,"ohe__in.hvac_heating_efficiency_Fuel Wall/Floor Furnace, 68% AFUE",1337.3166092477632
+9212,ohe__in.hvac_heating_type_Ducted Heating,522.0472880830755
+9230,"ohe__in.hvac_shared_efficiencies_Boiler Baseboards Heating Only, Electricity",26.397554399693835
+9233,ohe__in.hvac_shared_efficiencies_None,115.0048603058234
+10484,ohe__in.heating_unavailable_period_Never,6.617593832076851
+12703,ohe__in.hot_water_fixtures_100% Usage,28.003598688257043
+12704,ohe__in.hot_water_fixtures_110% Usage,9.343854298858794
+12708,ohe__in.hot_water_fixtures_150% Usage,10.926807164821886
+12714,ohe__in.hot_water_fixtures_60% Usage,14.509345920143721
+12716,ohe__in.hot_water_fixtures_80% Usage,60.76384389511978
+12719,ohe__in.water_heater_efficiency_Electric Premium,126.00002318170853
+12724,ohe__in.water_heater_efficiency_Fuel Oil Standard,207.7894278140562
+12726,ohe__in.water_heater_efficiency_Natural Gas Standard,546.9715328822024
+12741,ohe__in.water_heater_fuel_Natural Gas,95.81725322455887
+12747,ohe__in.water_heater_in_unit_Yes,4.718213424375732e-05
+12753,ohe__in.water_heater_location_Living Space,510.82791847764514
+12754,ohe__in.water_heater_location_Outside,162.39019265892415
+12755,ohe__in.water_heater_location_Unheated Basement,878.8648463013435
+12760,ohe__in.clothes_dryer_Gas,265.5324814344864
+12765,ohe__in.clothes_washer_Standard,49.94943658157965
+12766,ohe__in.cooking_range_Electric Induction,142.06974402751183
+12767,ohe__in.cooking_range_Electric Resistance,27.781656370707978
+12771,ohe__in.dishwasher_290 Rated kWh,10.647438634733001
+12776,ohe__in.misc_extra_refrigerator_EF 15.9,137.15597554602522
+12778,ohe__in.misc_extra_refrigerator_EF 19.9,68.87111255768384
+12781,ohe__in.misc_extra_refrigerator_None,281.4248249202378
+12783,ohe__in.misc_freezer_None,1.53600735636347e-05
+12785,ohe__in.misc_gas_fireplace_None,0.00011578064685725639
+12790,ohe__in.misc_hot_tub_spa_Electricity,6.846573394150274
+12792,ohe__in.misc_hot_tub_spa_None,172.47794114740825
+12796,ohe__in.misc_pool_heater_Natural Gas,112.79465156342215
+12800,ohe__in.misc_pool_pump_None,4.579999542917582e-05
+12802,ohe__in.misc_well_pump_Typical Efficiency,2.726819909561498e-05
+12803,ohe__in.refrigerator_EF 10.2,81.25520053079674
+12804,ohe__in.refrigerator_EF 10.5,61.390844434340934
+12812,ohe__in.usage_level_Low,346.7733080755763
+12816,ohe__in.lighting_100% LED,49.76327324465595
+12818,ohe__in.plug_loads_101%,4588.66936956677
+12819,ohe__in.plug_loads_102%,33.72210410751933
+12825,ohe__in.plug_loads_110%,1396.7794405471511
+12828,ohe__in.plug_loads_121%,947.7123013099211
+12829,ohe__in.plug_loads_123%,1052.134825456726
+12830,ohe__in.plug_loads_134%,1022.4081623004266
+12832,ohe__in.plug_loads_140%,3355.3457417459927
+12835,ohe__in.plug_loads_78%,2984.8906261523284
+12837,ohe__in.plug_loads_82%,3638.531008484199
+12839,ohe__in.plug_loads_85%,6937.357461112998
+12842,ohe__in.plug_loads_91%,4306.304093665103
+12844,ohe__in.plug_loads_95%,5909.8911760802175
+12847,ohe__in.plug_loads_99%,7935.4398615342125
+12849,ohe__in.area_median_income_100-120%,83.95630541209798
+12850,ohe__in.area_median_income_120-150%,88.75417057677453
+12860,ohe__in.federal_poverty_level_300-400%,81.48648666116321
+12861,ohe__in.federal_poverty_level_400%+,122.77134363903168
+12864,ohe__in.income_100000-119999,42.01882427197722
+12865,ohe__in.income_120000-139999,63.34435956098941
+12866,ohe__in.income_140000-159999,9.731537448862905
+12868,ohe__in.income_160000-179999,238.49489025993978
+12869,ohe__in.income_180000-199999,45.163343140423784
+12873,ohe__in.income_30000-34999,39.72362682115682
+12874,ohe__in.income_35000-39999,46.35094354621426
+12875,ohe__in.income_40000-44999,93.1619998485364
+12876,ohe__in.income_45000-49999,84.76154309780148
+12884,ohe__in.occupants_1,580.3060611079837
+12886,ohe__in.occupants_2,549.7572391690546
+12887,ohe__in.occupants_3,391.7959912721128
+12888,ohe__in.occupants_4,177.7202155615214
+12889,ohe__in.occupants_5,30.49924797301212
+12896,ohe__in.state_metro_median_income_120-150%,26.651708337592222
+12899,ohe__in.state_metro_median_income_60-80%,105.76408995097464
+12900,ohe__in.state_metro_median_income_80-100%,70.72747748751951
+12903,ohe__in.tenure_Owner,595.4611330175962
+12906,num__in.sqft..ft2,7053.9318050098245
+12907,num__in.bedrooms,31.224501826204577
+12908,num__in.ground_thermal_conductivity,84.55220650347725
+12909,num__in.air_leakage_to_outside_ach50,5100.165305816846
+12911,num__in.geometry_stories_log,1093.8682745466424
+12913,num__in.sqft..ft2 in.bedrooms,243.84710126377195
+12914,num__in.sqft..ft2 in.ground_thermal_conductivity,441.97596500882685
+12915,num__in.sqft..ft2 in.air_leakage_to_outside_ach50,3735.3673256538214
+12917,num__in.sqft..ft2 in.geometry_stories_log,149.3947906577314
+12919,num__in.bedrooms in.ground_thermal_conductivity,25.57329026760003
+12920,num__in.bedrooms in.air_leakage_to_outside_ach50,45.23496195819554
+12922,num__in.bedrooms in.geometry_stories_log,131.31456133883194
+12924,num__in.ground_thermal_conductivity in.air_leakage_to_outside_ach50,380.29271219337437
+12926,num__in.ground_thermal_conductivity in.geometry_stories_log,58.22649165653823
+12927,num__in.air_leakage_to_outside_ach50^2,226.5272416595864
+12929,num__in.air_leakage_to_outside_ach50 in.geometry_stories_log,1112.1321550098098
+12930,num__in.electric_panel_service_rating..a^2,280.3229903578962
+12932,num__in.geometry_stories_log^2,5.6660351173692085
